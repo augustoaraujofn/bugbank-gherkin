@@ -109,3 +109,10 @@ Funcionalidade: Transferência entre contas
     Então a aplicação não deve concluir a transferência
     E deve indicar que o campo descrição é obrigatório
     E o saldo da conta de origem deve permanecer inalterado
+
+  @CT-TRA-012 @negativo
+   Cenário: Tentar transferir sem preencher nenhuma informação
+    Dado que acesso a funcionalidade de transferência
+    Quando clico em transferir agora sem preencher os campos
+    Então a aplicação não deve concluir a transferência
+    E deve exibir mensagens de validação indicando os campos obrigatórios
