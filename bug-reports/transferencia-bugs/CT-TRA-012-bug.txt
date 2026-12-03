@@ -36,6 +36,6 @@ Ao tentar realizar a transferência sem preencher nenhum dos campos, a aplicaç�
 A mensagem apresentada não é adequada para o usuário final, pois expõe um erro técnico em vez de informar que os campos obrigatórios precisam ser preenchidos. Além disso, não apresenta orientações claras sobre os campos que devem ser informados.
 
 ## Evidências
-- **Captura de tela ou vídeo: 
+- **Captura de tela ou vídeo: https://www.awesomescreenshot.com/video/58890484?key=6201ff77091f7f389d2243877db8f9e1
 - **Dados fictícios utilizados: Nenhum campo preenchido.
 - **Frequência: Sempre (em todas as tentativas realizadas durante os testes).
