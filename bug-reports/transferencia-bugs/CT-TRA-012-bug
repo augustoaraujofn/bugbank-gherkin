@@ -1,0 +1,41 @@
+# BUG: CT-TRA-012 — Erro de validação ao tentar transferir sem preencher os campos obrigatórios
+
+**Título:** Aplicação exibe mensagem técnica de erro ao tentar realizar transferência sem preencher os campos obrigatórios  
+**Funcionalidade:** Transferência entre contas  
+**Cenário relacionado:** CT-TRA-012 — Tentar transferir sem preencher nenhuma informação  
+**Data da identificação:** 26/11/2026  
+**Ambiente (navegador e sistema):** Google Chrome / Linux  
+**Severidade:** Média  
+**Prioridade:** Alta
+
+## Pré-condições
+- Acessar a aplicação BugBank.
+- Possuir uma conta cadastrada e estar logado nela.
+- Acessar a funcionalidade de transferência.
+
+## Passos para reproduzir
+
+1. Acessar a funcionalidade de Transferência.
+2. Deixar o campo Número da conta vazio.
+3. Deixar o campo Dígito vazio.
+4. Deixar o campo Valor da transferência vazio.
+5. Deixar o campo Descrição vazio.
+6. Clicar no botão Transferir agora.
+7. Verificar a mensagem de erro apresentada pela aplicação.
+
+## Resultado esperado
+
+A aplicação deve identificar que os campos obrigatórios não foram preenchidos, impedir a realização da transferência e exibir mensagens de validação claras e compreensíveis, orientando o usuário sobre quais informações precisam ser preenchidas.
+
+## Resultado encontrado
+
+Ao tentar realizar a transferência sem preencher nenhum dos campos, a aplicação exibe uma mensagem técnica de erro em inglês abaixo do campo Valor da transferência:
+
+`transferValue must be a 'number' type, but the final value was: 'NaN' (cast from the value '""').`
+
+A mensagem apresentada não é adequada para o usuário final, pois expõe um erro técnico em vez de informar que os campos obrigatórios precisam ser preenchidos. Além disso, não apresenta orientações claras sobre os campos que devem ser informados.
+
+## Evidências
+- **Captura de tela ou vídeo: 
+- **Dados fictícios utilizados: Nenhum campo preenchido.
+- **Frequência: Sempre (em todas as tentativas realizadas durante os testes).
