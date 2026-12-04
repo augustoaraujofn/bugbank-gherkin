@@ -60,11 +60,18 @@ Os cenários foram organizados de acordo com as funcionalidades da aplicação:
 bugbank-gherkin/
 │
 ├── bug-reports/
-│   ├── CT-CAD-007-bug
-|   └── CT-CAD-009-bug   
+│   ├── cadastro-bugs/
+│   │   ├── CT-CAD-007-bug
+│   │   └── CT-CAD-009-bug
+│   │
+│   └── transferencia-bugs/
+│       ├── CT-TRA-010-bug.txt
+│       ├── CT-TRA-011-bug.txt
+│       └── CT-TRA-012-bug.txt
+│
 ├── docs/
 │   ├── analise-inicial.md
-│   └──plano-de-testes.md   
+│   └── plano-de-testes.md
 │
 ├── evidências/
 │   ├── cadastro.evid
@@ -73,7 +80,7 @@ bugbank-gherkin/
 │   ├── login.evid
 │   ├── pagamento.evid
 │   ├── saque.evid
-|   └── transferencia.evid
+│   └── transferencia.evid
 │
 ├── features/
 │   ├── cadastro.feature
@@ -82,7 +89,7 @@ bugbank-gherkin/
 │   ├── login.feature
 │   ├── pagamento.feature
 │   ├── saque.feature
-|   └── transferencia.feature
+│   └── transferencia.feature
 │
 └── README.md
 ```
